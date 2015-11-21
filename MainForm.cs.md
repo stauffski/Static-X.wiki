@@ -1,0 +1,2 @@
+#Summary
+This forms class provides the visual interface to change settings and view the static effect. "MainForm" passes a picture box to the static generator. Contains some code that runs an Easter Egg. All functions and classes named "*Old" are obsolete and kept for historical purposes. It provides a neat view of the evolution of the program. Reading the comments will provide instruction to re-implement some of these old parts.
